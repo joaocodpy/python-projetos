@@ -14,7 +14,7 @@
 
 ---
 
-## 01. Repository Overview | Visão Geral
+## Repository Overview | Visão Geral
 
 This repository contains projects developed to practice programming, explore Python capabilities and build practical solutions.
 
@@ -24,15 +24,15 @@ The main goal is to transform theoretical knowledge into practical experience th
 
 O principal objetivo é transformar conhecimento teórico em experiência prática através do desenvolvimento contínuo.
 
-## 02. Featured Projects | Projetos
+## Featured Projects | Projetos
 
-| # | Project | Description | Language |
-|:--:|---|---|:--:|
-| 01 | Calculator | Basic mathematical operations | Python |
+| Project | Description | Language |
+|---|---|:--:|
+| Calculator | Basic mathematical operations | Python |
 
 > More projects coming soon.
 
-## 03. Technologies | Tecnologias
+## Technologies | Tecnologias
 
 <div align="center">
 
@@ -40,7 +40,7 @@ O principal objetivo é transformar conhecimento teórico em experiência práti
 
 </div>
 
-## 04. Development Focus | Áreas de Desenvolvimento
+## Development Focus | Áreas de Desenvolvimento
 
 - Programming Logic | Lógica de Programação
 - Automation | Automação
@@ -48,22 +48,7 @@ O principal objetivo é transformar conhecimento teórico em experiência práti
 - Data Structures | Estruturas de Dados
 - Software Development | Desenvolvimento de Software
 
-## 05. Repository Structure | Estrutura
-
-```text
-python-projetos/
-│
-├── README.md
-│
-└── projects/
-    ├── calculator/
-    ├── ...
-    └── ...
-```
-
-*The structure evolves as new projects are added.*
-
-## 06. Execution | Execução
+## Execution | Execução
 
 Clone the repository:
 
@@ -83,7 +68,7 @@ Run a project:
 python nome_do_arquivo.py
 ```
 
-## 07. Author | Desenvolvedor
+## Author | Desenvolvedor
 
 <div align="center">
 
