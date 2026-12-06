@@ -11,6 +11,7 @@ while(True):
  print('[**] conta de potência..(**)')
  print('[0] sair...')
 
+ escolha = int
  numero1 = float(input("Digite o primeiro número: "))
  operacao = input("Digite a operação (+, -, *, /): ")
  numero2 = float(input("Digite o segundo número: "))
@@ -25,9 +26,8 @@ while(True):
   print(numero1 * numero2)
  elif(operacao == '**'):
   print(numero1 ** numero2)
- elif(operacao == 0):
-  print('Saindo da calculadora...')
-  break
+ else:
+  print('escolha inválida')
 
- 
-#codigo feito 100% funcionando!.
+ print('histórico de cálcul0os')
+ print(f'{numero1, operacao , numero2}')
