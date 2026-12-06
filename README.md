@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:161B22,100:312E81&height=200&section=header&text=PYTHON%20PROJECTS&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=Projects%20%7C%20Development%20%7C%20Learning&descAlignY=68&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:161B22,100:312E81&height=200&section=header&text=PYTHON%20PROJETOS%20%7C%20PROJECTS&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=Development%20%7C%20Learning%20%7C%20Practice&descAlignY=68&descSize=15" width="100%" />
 
 **A collection of projects developed with Python.**
 
