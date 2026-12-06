@@ -1,93 +1,104 @@
-# 🐍 João | Python Projects
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=6C63FF&fontSize=42&height=100&section=header&text=PYTHON%20PROJECTS&fontAlignY=55" width="100%" />
 
-  **Transformando conhecimento em código.**
+**A collection of projects developed with Python.**
 
-  Repositório dedicado à prática, desenvolvimento e evolução dos meus conhecimentos em Python.
+*Uma coleção de projetos desenvolvidos com Python.*
 
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-8A2BE2?style=for-the-badge)
-  ![Learning](https://img.shields.io/badge/Focus-Continuous%20Learning-6C63FF?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Development-Active-6C63FF?style=flat-square)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre o repositório
+## 01. Repository Overview | Visão Geral
 
-Este é o espaço onde coloco em prática tudo o que aprendo sobre **Python**.
+This repository contains projects developed to practice programming, explore Python capabilities and build practical solutions.
 
-Aqui você encontrará projetos desenvolvidos para aprimorar minha lógica de programação, explorar novas funcionalidades da linguagem e transformar conceitos em aplicações reais.
+Este repositório reúne projetos desenvolvidos para praticar programação, explorar os recursos do Python e construir soluções práticas.
 
-Meu objetivo é evoluir constantemente, desenvolvendo projetos cada vez mais completos e explorando diferentes possibilidades com Python.
+The main goal is to transform theoretical knowledge into practical experience through continuous development.
 
-## 📂 Projetos
+O principal objetivo é transformar conhecimento teórico em experiência prática através do desenvolvimento contínuo.
 
-| Projeto | Descrição | Tecnologia |
-|---|---|---|
-| 🧮 Calculadora | Calculadora desenvolvida em Python | Python |
+## 02. Featured Projects | Projetos
 
-> Novos projetos serão adicionados conforme minha evolução.
+| # | Project | Description | Language |
+|:--:|---|---|:--:|
+| 01 | Calculator | Basic mathematical operations | Python |
 
-## 🛠️ Tecnologias
+> More projects coming soon.
 
-<div align="left">
+## 03. Technologies | Tecnologias
 
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" />
 
 </div>
 
-## 🚀 Como executar os projetos
+## 04. Development Focus | Áreas de Desenvolvimento
 
-1. Clone este repositório:
+- Programming Logic | Lógica de Programação
+- Automation | Automação
+- APIs & Integrations | APIs e Integrações
+- Data Structures | Estruturas de Dados
+- Software Development | Desenvolvimento de Software
+
+## 05. Repository Structure | Estrutura
+
+```text
+python-projetos/
+│
+├── README.md
+│
+└── projects/
+    ├── calculator/
+    ├── ...
+    └── ...
+```
+
+*The structure evolves as new projects are added.*
+
+## 06. Execution | Execução
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/joaocodpy/python-projetos.git
 ```
 
-2. Entre na pasta:
+Enter the directory:
 
 ```bash
 cd python-projetos
 ```
 
-3. Execute um projeto:
+Run a project:
 
 ```bash
-python calculadora.py
+python nome_do_arquivo.py
 ```
 
-*Certifique-se de ter o Python instalado em sua máquina.*
+## 07. Author | Desenvolvedor
 
-## 🎯 Objetivos
+<div align="center">
 
-- [x] Criar os primeiros projetos em Python.
-- [x] Praticar lógica de programação.
-- [ ] Desenvolver projetos mais completos.
-- [ ] Explorar APIs e bibliotecas.
-- [ ] Criar aplicações com diferentes funcionalidades.
-- [ ] Evoluir do básico ao avançado.
+**JOÃO | PYTHON DEVELOPER IN PROGRESS**
 
-## 📈 Minha evolução
+[![GitHub](https://img.shields.io/badge/GitHub-joaocodpy-181717?style=for-the-badge&logo=github)](https://github.com/joaocodpy)
 
-Acredito que programação se aprende praticando.
-
-Cada projeto representa uma oportunidade de aprender algo novo, resolver problemas e melhorar minhas habilidades como desenvolvedor.
-
-Este repositório é parte da minha jornada na programação.
+</div>
 
 ---
 
 <div align="center">
 
-### 🔗 Conecte-se comigo
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=2&section=footer" width="100%" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-joaocodpy-181717?style=for-the-badge&logo=github)](https://github.com/joaocodpy)
-
-**Feito com Python e dedicação. 🐍**
+<sub>JOÃO | PYTHON PROJECTS • 2026</sub>
 
 </div>
